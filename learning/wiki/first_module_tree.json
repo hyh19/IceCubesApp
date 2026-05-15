@@ -1,0 +1,1004 @@
+[
+  {
+    "name": "Application Core",
+    "slug": "application-core",
+    "files": [
+      "IceCubesApp/App/Main/AppView.swift",
+      "IceCubesApp/App/Main/IceCubesApp+Menu.swift",
+      "IceCubesApp/App/Main/IceCubesApp+Scene.swift",
+      "IceCubesApp/App/Main/IceCubesApp.swift",
+      "IceCubesApp/App/Router/AppRegistry.swift",
+      "IceCubesApp/App/Router/SafariRouter.swift",
+      "IceCubesApp/App/Tabs/Tabs.swift"
+    ]
+  },
+  {
+    "name": "UI Components & Design System",
+    "slug": "ui-components-design-system",
+    "files": [
+      "Packages/DesignSystem/Sources/DesignSystem/AccountExt.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/CardBackgroundModifier.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/ColorSet.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/ConditionalModifier.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/DesignSystem.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Font.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/FontPicker.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Resources/Colors.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/SFSymbols.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/SceneDelegate.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Theme.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/ThemeApplier.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/ThemeStorage.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/ToolbarItem/CancelToolbarItem.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/ToolbarItem/CloseToolbarItem.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/AccountPopoverView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/AvatarView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/EmojiText.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/ErrorView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/FollowRequestButtons.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/GifView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/LazyResizableImage.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/NextPageView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/PlaceholderView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/ScrollToView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/StatusEditorToolbarItem.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/TagChartView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/TagRowView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/ThemePreviewView.swift",
+      "Packages/DesignSystem/Sources/DesignSystem/Views/ToastOverlayView.swift"
+    ]
+  },
+  {
+    "name": "Status & Timeline Management",
+    "slug": "status-timeline-management",
+    "files": [],
+    "children": [
+      {
+        "name": "Status & Timeline Management — StatusKit",
+        "slug": "status-timeline-management-statuskit",
+        "files": [
+          "Packages/StatusKit/Sources/StatusKit/Detail/StatusDetailView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Detail/StatusDetailViewModel.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AIPrompt.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AccessoryView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AutoComplete/AutoCompleteView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AutoComplete/ExpandedView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AutoComplete/MentionsView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AutoComplete/RecentTagsView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AutoComplete/RemoteTagsView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/AutoComplete/SuggestedTagsView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/CameraPickerView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/CategorizedEmojiContainer.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/Compressor.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/CustomEmojisView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/LangButton.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/LanguageSheetView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/MediaContainer.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/MediaEditView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/MediaPickerPanelView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/MediaView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/PollView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Components/UTTypeSupported.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Drafts/DraftsListView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/EditorFocusState.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/EditorMode.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/EditorStore.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/EditorView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/MainView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/PrivacyMenu.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/AutocompleteService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/CustomEmojiService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/MediaDescriptionService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/MediaIngestionService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/MediaUploadService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/PostingService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/TextEditingService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Services/TextService.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/TextState.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/ToolbarItems.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/UITextView/Coordinator.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/UITextView/Modifiers.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/UITextView/Representable.swift",
+          "Packages/StatusKit/Sources/StatusKit/Editor/UITextView/TextView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Embed/StatusEmbeddedView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Ext/Visibility.swift",
+          "Packages/StatusKit/Sources/StatusKit/History/StatusEditHistoryView.swift",
+          "Packages/StatusKit/Sources/StatusKit/LanguageDetection/LanguageDetection.swift",
+          "Packages/StatusKit/Sources/StatusKit/List/StatusesFetcher.swift",
+          "Packages/StatusKit/Sources/StatusKit/List/StatusesListView.swift",
+          "Packages/StatusKit/Sources/StatusKit/List/TimelineGapView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Poll/StatusPollView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Poll/StatusPollViewModel.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/StatusActionButtonStyle.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/StatusRowAccessibilityLabel.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/StatusRowView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/StatusRowViewModel.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusActionButton.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowActionsView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowCardView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowContentView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowContextMenu.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowDetailView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowHeaderView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowMediaPreviewView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowReblogView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowReplyView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowSpoilerView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowSwipeView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowTagView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowTagsView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowTextView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/Subviews/StatusRowTranslateView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Share/StatusRowSelectableTextView.swift",
+          "Packages/StatusKit/Sources/StatusKit/Share/StatusRowShareAsImageView.swift"
+        ]
+      },
+      {
+        "name": "Status & Timeline Management — Timeline",
+        "slug": "status-timeline-management-timeline",
+        "files": [
+          "Packages/Timeline/Sources/Timeline/TimelineContentFilter.swift",
+          "Packages/Timeline/Sources/Timeline/TimelineFilter.swift",
+          "Packages/Timeline/Sources/Timeline/TimelineUnreadStatusesObserver.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineContentFilterView.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineHeaderView.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineListView.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineQuickAccessPills.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineTagGroupheaderView.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineTagHeaderView.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineToolbarTagGroupButton.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineToolbarTitleView.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineView.swift",
+          "Packages/Timeline/Sources/Timeline/View/TimelineViewModel.swift",
+          "Packages/Timeline/Sources/Timeline/actors/TimelineCache.swift",
+          "Packages/Timeline/Sources/Timeline/actors/TimelineDatasource.swift",
+          "Packages/Timeline/Sources/Timeline/actors/TimelineStatusFetcher.swift"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Account & Profile Management",
+    "slug": "account-profile-management",
+    "files": [],
+    "children": [
+      {
+        "name": "Account & Profile Management — Account",
+        "slug": "account-profile-management-account",
+        "files": [
+          "Packages/Account/Sources/Account/AccountsList/AccountsListRow.swift",
+          "Packages/Account/Sources/Account/AccountsList/AccountsListView.swift",
+          "Packages/Account/Sources/Account/AccountsList/AccountsListViewModel.swift",
+          "Packages/Account/Sources/Account/Detail/AccountDetailContextMenu.swift",
+          "Packages/Account/Sources/Account/Detail/AccountDetailHeaderView.swift",
+          "Packages/Account/Sources/Account/Detail/AccountDetailState.swift",
+          "Packages/Account/Sources/Account/Detail/AccountDetailView.swift",
+          "Packages/Account/Sources/Account/Detail/Components/AccountAvatarView.swift",
+          "Packages/Account/Sources/Account/Detail/Components/AccountDetailToolbar.swift",
+          "Packages/Account/Sources/Account/Detail/Components/AccountFieldsView.swift",
+          "Packages/Account/Sources/Account/Detail/Components/AccountHeaderImageView.swift",
+          "Packages/Account/Sources/Account/Detail/Components/AccountInfoView.swift",
+          "Packages/Account/Sources/Account/Detail/Components/AccountStatsView.swift",
+          "Packages/Account/Sources/Account/Detail/Components/FamiliarFollowersView.swift",
+          "Packages/Account/Sources/Account/Detail/Components/FeaturedTagsView.swift",
+          "Packages/Account/Sources/Account/Detail/MediaGrid/AccountDetailMediaGridView.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/Base/AccountTabFetcher.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/Base/AccountTabManager.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/Base/AccountTabProtocol.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/Base/AnyStatusesListView.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/BookmarksTab.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/BoostsTab.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/FavoritesTab.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/MediaTab.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/RepliesTab.swift",
+          "Packages/Account/Sources/Account/Detail/Tabs/StatusesTab.swift",
+          "Packages/Account/Sources/Account/Edit/EditAccountView.swift",
+          "Packages/Account/Sources/Account/Edit/EditAccountViewModel.swift",
+          "Packages/Account/Sources/Account/Edit/EditRelationshipNoteView.swift",
+          "Packages/Account/Sources/Account/Filters/EditFilterView.swift",
+          "Packages/Account/Sources/Account/Filters/FiltersListView.swift",
+          "Packages/Account/Sources/Account/Follow/FollowButton.swift",
+          "Packages/Account/Sources/Account/Lists/ListsListView.swift",
+          "Packages/Account/Sources/Account/Metrics/AccountMetricsComponents.swift",
+          "Packages/Account/Sources/Account/Metrics/AccountMetricsStore.swift",
+          "Packages/Account/Sources/Account/Metrics/AccountMetricsTypes.swift",
+          "Packages/Account/Sources/Account/Metrics/AccountMetricsView.swift",
+          "Packages/Account/Sources/Account/Metrics/MetricsChartSelectionOverlay.swift",
+          "Packages/Account/Sources/Account/StatusesLists/AccountStatusesFetcher.swift",
+          "Packages/Account/Sources/Account/StatusesLists/AccountStatusesListView.swift",
+          "Packages/Account/Sources/Account/Tags/FollowedTagsListView.swift"
+        ]
+      },
+      {
+        "name": "Account & Profile Management — AppAccount",
+        "slug": "account-profile-management-appaccount",
+        "files": [
+          "Packages/AppAccount/Sources/AppAccount/AppAccount.swift",
+          "Packages/AppAccount/Sources/AppAccount/AppAccountView.swift",
+          "Packages/AppAccount/Sources/AppAccount/AppAccountViewModel.swift",
+          "Packages/AppAccount/Sources/AppAccount/AppAccountsManager.swift",
+          "Packages/AppAccount/Sources/AppAccount/AppAccountsSelectorView.swift"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Notifications & Conversations",
+    "slug": "notifications-conversations",
+    "files": [
+      "Packages/Conversations/Sources/Conversations/Detail/ConversationDetailDataSource.swift",
+      "Packages/Conversations/Sources/Conversations/Detail/ConversationDetailState.swift",
+      "Packages/Conversations/Sources/Conversations/Detail/ConversationDetailView.swift",
+      "Packages/Conversations/Sources/Conversations/Detail/ConversationInputView.swift",
+      "Packages/Conversations/Sources/Conversations/Detail/ConversationMessageView.swift",
+      "Packages/Conversations/Sources/Conversations/List/ConversationsListDataSource.swift",
+      "Packages/Conversations/Sources/Conversations/List/ConversationsListRow.swift",
+      "Packages/Conversations/Sources/Conversations/List/ConversationsListState.swift",
+      "Packages/Conversations/Sources/Conversations/List/ConversationsListView.swift",
+      "Packages/Notifications/Sources/Notifications/List/NotificationsHeaderFilteredView.swift",
+      "Packages/Notifications/Sources/Notifications/List/NotificationsListDataSource.swift",
+      "Packages/Notifications/Sources/Notifications/List/NotificationsListState.swift",
+      "Packages/Notifications/Sources/Notifications/List/NotificationsListView.swift",
+      "Packages/Notifications/Sources/Notifications/List/NotificationsPolicyView.swift",
+      "Packages/Notifications/Sources/Notifications/Models/ConsolidatedNotificationExt.swift",
+      "Packages/Notifications/Sources/Notifications/Models/Notification+Consolidated.swift",
+      "Packages/Notifications/Sources/Notifications/Models/NotificationExt.swift",
+      "Packages/Notifications/Sources/Notifications/Models/NotificationTypeExt.swift",
+      "Packages/Notifications/Sources/Notifications/Requests/NotificationsRequestsListView.swift",
+      "Packages/Notifications/Sources/Notifications/Requests/NotificationsRequestsRowView.swift",
+      "Packages/Notifications/Sources/Notifications/Row/NotificationRowAccessibilityActionsView.swift",
+      "Packages/Notifications/Sources/Notifications/Row/NotificationRowAppendTextView.swift",
+      "Packages/Notifications/Sources/Notifications/Row/NotificationRowAvatarView.swift",
+      "Packages/Notifications/Sources/Notifications/Row/NotificationRowContentView.swift",
+      "Packages/Notifications/Sources/Notifications/Row/NotificationRowIconView.swift",
+      "Packages/Notifications/Sources/Notifications/Row/NotificationRowMainLabelView.swift",
+      "Packages/Notifications/Sources/Notifications/Row/NotificationRowView.swift",
+      "IceCubesNotifications/NotificationService.swift",
+      "IceCubesNotifications/NotificationServiceSupport.swift"
+    ]
+  },
+  {
+    "name": "Environment & Services",
+    "slug": "environment-services",
+    "files": [
+      "Packages/Env/Sources/Env/CurrentAccount.swift",
+      "Packages/Env/Sources/Env/CurrentInstance.swift",
+      "Packages/Env/Sources/Env/CustomEnvValues.swift",
+      "Packages/Env/Sources/Env/DeepLUserAPIHandler.swift",
+      "Packages/Env/Sources/Env/Duration.swift",
+      "Packages/Env/Sources/Env/Ext/AppStorage.swift",
+      "Packages/Env/Sources/Env/Ext/TranslationView.swift",
+      "Packages/Env/Sources/Env/HapticManager.swift",
+      "Packages/Env/Sources/Env/NotificationsName.swift",
+      "Packages/Env/Sources/Env/PollPreferences.swift",
+      "Packages/Env/Sources/Env/PreferredBoostButtonBehavior.swift",
+      "Packages/Env/Sources/Env/PreferredBrowser.swift",
+      "Packages/Env/Sources/Env/PreferredShareButtonBehavior.swift",
+      "Packages/Env/Sources/Env/PreviewEnv.swift",
+      "Packages/Env/Sources/Env/PushNotificationsService.swift",
+      "Packages/Env/Sources/Env/QuickLook.swift",
+      "Packages/Env/Sources/Env/Router.swift",
+      "Packages/Env/Sources/Env/SoundEffectManager.swift",
+      "Packages/Env/Sources/Env/StatusAction.swift",
+      "Packages/Env/Sources/Env/StatusDataController.swift",
+      "Packages/Env/Sources/Env/StatusEmbedCache.swift",
+      "Packages/Env/Sources/Env/StreamWatcher.swift",
+      "Packages/Env/Sources/Env/Telemetry.swift",
+      "Packages/Env/Sources/Env/ToastCenter.swift",
+      "Packages/Env/Sources/Env/TranslationType.swift",
+      "Packages/Env/Sources/Env/UserPreferences.swift"
+    ]
+  },
+  {
+    "name": "Network Layer",
+    "slug": "network-layer",
+    "files": [
+      "Packages/NetworkClient/Sources/NetworkClient/DeepLClient.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Accounts.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Apps.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Conversations.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/CustomEmojis.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Endpoint.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/FollowRequests.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Instances.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Lists.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Markers.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Media.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Notifications.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Oauth.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Polls.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Profile.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Push.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Search.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/ServerFilters.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Statuses.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Streaming.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Tags.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Timelines.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Trends.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/InstanceSocialClient.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/LinkHandler.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/MastodonClient.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/OpenAIClient.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/String.swift",
+      "Packages/NetworkClient/Sources/NetworkClient/URLData.swift"
+    ]
+  },
+  {
+    "name": "Data Models",
+    "slug": "data-models",
+    "files": [
+      "Packages/Models/Sources/Models/Account.swift",
+      "Packages/Models/Sources/Models/Alias/DateFormatterCache.swift",
+      "Packages/Models/Sources/Models/Alias/HTMLString.swift",
+      "Packages/Models/Sources/Models/Alias/ServerDate.swift",
+      "Packages/Models/Sources/Models/App/App.swift",
+      "Packages/Models/Sources/Models/AppAccount.swift",
+      "Packages/Models/Sources/Models/Application.swift",
+      "Packages/Models/Sources/Models/Card.swift",
+      "Packages/Models/Sources/Models/ConsolidatedNotification.swift",
+      "Packages/Models/Sources/Models/Conversation.swift",
+      "Packages/Models/Sources/Models/Emoji.swift",
+      "Packages/Models/Sources/Models/Filter.swift",
+      "Packages/Models/Sources/Models/GroupedNotificationsResults.swift",
+      "Packages/Models/Sources/Models/History.swift",
+      "Packages/Models/Sources/Models/Instance.swift",
+      "Packages/Models/Sources/Models/InstanceApp.swift",
+      "Packages/Models/Sources/Models/InstanceSocial.swift",
+      "Packages/Models/Sources/Models/Language.swift",
+      "Packages/Models/Sources/Models/List.swift",
+      "Packages/Models/Sources/Models/Marker.swift",
+      "Packages/Models/Sources/Models/MastodonPushNotification.swift",
+      "Packages/Models/Sources/Models/MediaAttachement.swift",
+      "Packages/Models/Sources/Models/MediaStatus.swift",
+      "Packages/Models/Sources/Models/Mention.swift",
+      "Packages/Models/Sources/Models/Notification.swift",
+      "Packages/Models/Sources/Models/NotificationGroup.swift",
+      "Packages/Models/Sources/Models/NotificationsPolicy.swift",
+      "Packages/Models/Sources/Models/NotificationsRequest.swift",
+      "Packages/Models/Sources/Models/OauthToken.swift",
+      "Packages/Models/Sources/Models/PartialAccountWithAvatar.swift",
+      "Packages/Models/Sources/Models/Poll.swift",
+      "Packages/Models/Sources/Models/PostError.swift",
+      "Packages/Models/Sources/Models/PushSubscription.swift",
+      "Packages/Models/Sources/Models/Quote.swift",
+      "Packages/Models/Sources/Models/QuoteApproval.swift",
+      "Packages/Models/Sources/Models/Relationship.swift",
+      "Packages/Models/Sources/Models/SearchResults.swift",
+      "Packages/Models/Sources/Models/ServerError.swift",
+      "Packages/Models/Sources/Models/ServerFilter.swift",
+      "Packages/Models/Sources/Models/ServerPreferences.swift",
+      "Packages/Models/Sources/Models/Status.swift",
+      "Packages/Models/Sources/Models/StatusContext.swift",
+      "Packages/Models/Sources/Models/StatusHistory.swift",
+      "Packages/Models/Sources/Models/Stream/StreamEvent.swift",
+      "Packages/Models/Sources/Models/Stream/StreamMessage.swift",
+      "Packages/Models/Sources/Models/SwiftData/Draft.swift",
+      "Packages/Models/Sources/Models/SwiftData/LocalTimeline.swift",
+      "Packages/Models/Sources/Models/SwiftData/MetricsNotificationGroup.swift",
+      "Packages/Models/Sources/Models/SwiftData/RecentTag.swift",
+      "Packages/Models/Sources/Models/SwiftData/TagGroup.swift",
+      "Packages/Models/Sources/Models/Tag.swift",
+      "Packages/Models/Sources/Models/Timeline/TimelineItem.swift",
+      "Packages/Models/Sources/Models/Translation.swift"
+    ]
+  },
+  {
+    "name": "Media & UI Extensions",
+    "slug": "media-ui-extensions",
+    "files": [
+      "Packages/MediaUI/Sources/MediaUI/DisplayType.swift",
+      "Packages/MediaUI/Sources/MediaUI/MediaUIAttachmentImageView.swift",
+      "Packages/MediaUI/Sources/MediaUI/MediaUIAttachmentVideoView.swift",
+      "Packages/MediaUI/Sources/MediaUI/MediaUIShareLink.swift",
+      "Packages/MediaUI/Sources/MediaUI/MediaUITransferableImage.swift",
+      "Packages/MediaUI/Sources/MediaUI/MediaUIView.swift",
+      "Packages/MediaUI/Sources/MediaUI/MediaUIZoomableContainer.swift",
+      "Packages/MediaUI/Sources/MediaUI/QuickLookToolbarItem.swift",
+      "Packages/MediaUI/Sources/MediaUI/ShareToolbarItem.swift"
+    ]
+  },
+  {
+    "name": "Explore & Lists",
+    "slug": "explore-lists",
+    "files": [
+      "Packages/Explore/Sources/Explore/Components/QuickAccessView.swift",
+      "Packages/Explore/Sources/Explore/Components/TagsListView.swift",
+      "Packages/Explore/Sources/Explore/Components/TrendingLinksListView.swift",
+      "Packages/Explore/Sources/Explore/ExploreView.swift",
+      "Packages/Explore/Sources/Explore/SearchResultsView.swift",
+      "Packages/Explore/Sources/Explore/SearchScope.swift",
+      "Packages/Explore/Sources/Explore/Sections/SuggestedAccountsSection.swift",
+      "Packages/Explore/Sources/Explore/Sections/TrendingLinksSection.swift",
+      "Packages/Explore/Sources/Explore/Sections/TrendingPostsSection.swift",
+      "Packages/Explore/Sources/Explore/Sections/TrendingTagsSection.swift",
+      "Packages/Lists/Sources/Lists/AddAccounts/ListAddAccountView.swift",
+      "Packages/Lists/Sources/Lists/AddAccounts/ListAddAccountViewModel.swift",
+      "Packages/Lists/Sources/Lists/Create/ListCreateView.swift",
+      "Packages/Lists/Sources/Lists/Edit/ListEditView.swift",
+      "Packages/Lists/Sources/Lists/Edit/ListEditViewModel.swift"
+    ]
+  },
+  {
+    "name": "App Extensions & Intents",
+    "slug": "app-extensions-intents",
+    "files": [
+      "IceCubesActionExtension/ActionRequestHandler.swift",
+      "IceCubesAppIntents/AppAccountEntity.swift",
+      "IceCubesAppIntents/AppIntentService.swift",
+      "IceCubesAppIntents/InlinePostImageIntent.swift",
+      "IceCubesAppIntents/InlinePostIntent.swift",
+      "IceCubesAppIntents/ListEntity.swift",
+      "IceCubesAppIntents/PostImageIntent.swift",
+      "IceCubesAppIntents/PostIntent.swift",
+      "IceCubesAppIntents/TabIntent.swift",
+      "IceCubesAppIntents/TimelineFilterEntity.swift",
+      "IceCubesAppWidgetsExtension/AccountWidget/AccountWidget.swift",
+      "IceCubesAppWidgetsExtension/AccountWidget/AccountWidgetConfiguration.swift",
+      "IceCubesAppWidgetsExtension/AccountWidget/AccountWidgetView.swift",
+      "IceCubesAppWidgetsExtension/HashtagPostsWidget/HashtagPostsWidget.swift",
+      "IceCubesAppWidgetsExtension/HashtagPostsWidget/HashtagPostsWidgetConfiguration.swift",
+      "IceCubesAppWidgetsExtension/LatestPostsWidget/LatestPostsWidget.swift",
+      "IceCubesAppWidgetsExtension/LatestPostsWidget/LatestPostsWidgetConfiguration.swift",
+      "IceCubesAppWidgetsExtension/ListsWidget/ListsWidget.swift",
+      "IceCubesAppWidgetsExtension/ListsWidget/ListsWidgetConfiguration.swift",
+      "IceCubesAppWidgetsExtension/MentionWidget/MentionWidget.swift",
+      "IceCubesAppWidgetsExtension/MentionWidget/MentionWidgetConfiguration.swift",
+      "IceCubesAppWidgetsExtension/Shared/PostsWidgetView.swift",
+      "IceCubesAppWidgetsExtension/Shared/SharedUtils.swift",
+      "IceCubesShareExtension/ShareViewController.swift"
+    ]
+  },
+  {
+    "name": "Settings & UI Tabs",
+    "slug": "settings-ui-tabs",
+    "files": [
+      "IceCubesApp/App/Report/ReportView.swift",
+      "IceCubesApp/App/Tabs/ExploreTab.swift",
+      "IceCubesApp/App/Tabs/MessagesTab.swift",
+      "IceCubesApp/App/Tabs/NavigationSheet.swift",
+      "IceCubesApp/App/Tabs/NavigationTab.swift",
+      "IceCubesApp/App/Tabs/NotificationTab.swift",
+      "IceCubesApp/App/Tabs/ProfileTab.swift",
+      "IceCubesApp/App/Tabs/Settings/AboutView.swift",
+      "IceCubesApp/App/Tabs/Settings/AccountSettingView.swift",
+      "IceCubesApp/App/Tabs/Settings/AddAccountsView.swift",
+      "IceCubesApp/App/Tabs/Settings/ContentSettingsView.swift",
+      "IceCubesApp/App/Tabs/Settings/DisplaySettingsView.swift",
+      "IceCubesApp/App/Tabs/Settings/HapticSettingsView.swift",
+      "IceCubesApp/App/Tabs/Settings/IconSelectorView.swift",
+      "IceCubesApp/App/Tabs/Settings/InstanceInfoView.swift",
+      "IceCubesApp/App/Tabs/Settings/PushNotificationsView.swift",
+      "IceCubesApp/App/Tabs/Settings/RecenTagsSettingView.swift",
+      "IceCubesApp/App/Tabs/Settings/RemoteTimelinesSettingView.swift",
+      "IceCubesApp/App/Tabs/Settings/SettingsTab.swift",
+      "IceCubesApp/App/Tabs/Settings/SupportAppView.swift",
+      "IceCubesApp/App/Tabs/Settings/SwipeActionsSettingsView.swift",
+      "IceCubesApp/App/Tabs/Settings/TabbarEntriesSettingsView.swift",
+      "IceCubesApp/App/Tabs/Settings/TagsGroupSettingView.swift",
+      "IceCubesApp/App/Tabs/Settings/TranslationSettingsView.swift",
+      "IceCubesApp/App/Tabs/Settings/WishlistView.swift",
+      "IceCubesApp/App/Tabs/TagGroup/EditTagGroupView.swift",
+      "IceCubesApp/App/Tabs/Timeline/AddRemoteTimelineView.swift",
+      "IceCubesApp/App/Tabs/Timeline/TimelineTab.swift",
+      "IceCubesApp/App/Tabs/ToolbarTab.swift"
+    ]
+  },
+  {
+    "name": "Other",
+    "slug": "other",
+    "files": [],
+    "children": [
+      {
+        "name": "Other — AGENTS.MD",
+        "slug": "other-agents-md",
+        "files": [
+          "AGENTS.MD"
+        ]
+      },
+      {
+        "name": "Other — AlternateIcons-AppIconAlternate1.icon",
+        "slug": "other-alternateicons-appiconalternate1-icon",
+        "files": [
+          "AlternateIcons/AppIconAlternate1.icon/icon.json"
+        ]
+      },
+      {
+        "name": "Other — AlternateIcons-AppIconAlternate2.icon",
+        "slug": "other-alternateicons-appiconalternate2-icon",
+        "files": [
+          "AlternateIcons/AppIconAlternate2.icon/icon.json"
+        ]
+      },
+      {
+        "name": "Other — AlternateIcons-AppIconAlternate46.icon",
+        "slug": "other-alternateicons-appiconalternate46-icon",
+        "files": [
+          "AlternateIcons/AppIconAlternate46.icon/icon.json"
+        ]
+      },
+      {
+        "name": "Other — AppIcon.icon",
+        "slug": "other-appicon-icon",
+        "files": [
+          "AppIcon.icon/icon.json"
+        ]
+      },
+      {
+        "name": "Other — CLAUDE.md",
+        "slug": "other-claude-md",
+        "files": [
+          "CLAUDE.md"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension",
+        "slug": "other-icecubesactionextension",
+        "files": [
+          "IceCubesActionExtension/Action.js",
+          "IceCubesActionExtension/IceCubesActionExtension.entitlements",
+          "IceCubesActionExtension/Info.plist"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-Assets.xcassets",
+        "slug": "other-icecubesactionextension-assets-xcassets",
+        "files": [
+          "IceCubesActionExtension/Assets.xcassets/ActionIcon.appiconset/Contents.json",
+          "IceCubesActionExtension/Assets.xcassets/Contents.json"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-be.lproj",
+        "slug": "other-icecubesactionextension-be-lproj",
+        "files": [
+          "IceCubesActionExtension/be.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-ca.lproj",
+        "slug": "other-icecubesactionextension-ca-lproj",
+        "files": [
+          "IceCubesActionExtension/ca.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-en-GB.lproj",
+        "slug": "other-icecubesactionextension-en-gb-lproj",
+        "files": [
+          "IceCubesActionExtension/en-GB.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-en.lproj",
+        "slug": "other-icecubesactionextension-en-lproj",
+        "files": [
+          "IceCubesActionExtension/en.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-es.lproj",
+        "slug": "other-icecubesactionextension-es-lproj",
+        "files": [
+          "IceCubesActionExtension/es.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-eu.lproj",
+        "slug": "other-icecubesactionextension-eu-lproj",
+        "files": [
+          "IceCubesActionExtension/eu.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-ko.lproj",
+        "slug": "other-icecubesactionextension-ko-lproj",
+        "files": [
+          "IceCubesActionExtension/ko.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-nb.lproj",
+        "slug": "other-icecubesactionextension-nb-lproj",
+        "files": [
+          "IceCubesActionExtension/nb.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-pl.lproj",
+        "slug": "other-icecubesactionextension-pl-lproj",
+        "files": [
+          "IceCubesActionExtension/pl.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-uk.lproj",
+        "slug": "other-icecubesactionextension-uk-lproj",
+        "files": [
+          "IceCubesActionExtension/uk.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-zh-Hans.lproj",
+        "slug": "other-icecubesactionextension-zh-hans-lproj",
+        "files": [
+          "IceCubesActionExtension/zh-Hans.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesActionExtension-zh-Hant.lproj",
+        "slug": "other-icecubesactionextension-zh-hant-lproj",
+        "files": [
+          "IceCubesActionExtension/zh-Hant.lproj/InfoPlist.strings"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp-release.xcconfig",
+        "slug": "other-icecubesapp-release-xcconfig",
+        "files": [
+          "IceCubesApp-release.xcconfig"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp.xcconfig.template",
+        "slug": "other-icecubesapp-xcconfig-template",
+        "files": [
+          "IceCubesApp.xcconfig.template"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp.xcodeproj",
+        "slug": "other-icecubesapp-xcodeproj",
+        "files": [
+          "IceCubesApp.xcodeproj/project.pbxproj"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp.xcodeproj-project.xcworkspace",
+        "slug": "other-icecubesapp-xcodeproj-project-xcworkspace",
+        "files": [
+          "IceCubesApp.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+          "IceCubesApp.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp.xcodeproj-xcshareddata",
+        "slug": "other-icecubesapp-xcodeproj-xcshareddata",
+        "files": [
+          "IceCubesApp.xcodeproj/xcshareddata/xcschemes/IceCubesActionExtension.xcscheme",
+          "IceCubesApp.xcodeproj/xcshareddata/xcschemes/IceCubesApp.xcscheme",
+          "IceCubesApp.xcodeproj/xcshareddata/xcschemes/IceCubesAppWidgetsExtensionExtension.xcscheme",
+          "IceCubesApp.xcodeproj/xcshareddata/xcschemes/IceCubesNotifications.xcscheme",
+          "IceCubesApp.xcodeproj/xcshareddata/xcschemes/IceCubesShareExtension.xcscheme"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp-App",
+        "slug": "other-icecubesapp-app",
+        "files": [
+          "IceCubesApp/App/IceCubesApp-release.entitlements",
+          "IceCubesApp/App/IceCubesApp.entitlements"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp-Assets.xcassets",
+        "slug": "other-icecubesapp-assets-xcassets",
+        "files": [
+          "IceCubesApp/Assets.xcassets/AccentColor.colorset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIcon.solidimagestack/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIcon.solidimagestack/Mid.solidimagestacklayer/Content.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIcon.solidimagestack/Mid.solidimagestacklayer/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate0-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate1-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate15-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate15.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate16-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate16.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate2-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate22-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate22.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate23-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate23.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate24-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate24.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate25-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate25.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate26-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate26.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate27-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate27.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate28-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate28.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate29-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate29.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate3-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate3.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate30-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate30.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate31-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate31.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate32-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate32.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate33-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate33.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate34-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate34.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate35-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate35.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate36-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate36.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate37-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate37.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate38-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate38.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate39-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate39.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate4-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate4.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate40-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate40.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate41-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate41.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate42-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate42.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate43-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate43.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate44-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate44.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate45-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate45.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate46-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate47-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate47.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate48-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate48.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate49-image.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/AppIconAlternate49.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/Contents.json",
+          "IceCubesApp/Assets.xcassets/Icon.appiconset/Contents.json",
+          "IceCubesApp/Assets.xcassets/Rocket.Fill.symbolset/Contents.json",
+          "IceCubesApp/Assets.xcassets/Rocket.symbolset/Contents.json",
+          "IceCubesApp/Assets.xcassets/avatar.imageset/Contents.json",
+          "IceCubesApp/Assets.xcassets/avatar.imageset/avatar.heic"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp-Embeds",
+        "slug": "other-icecubesapp-embeds",
+        "files": [
+          "IceCubesApp/Embeds/glass.caf"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp",
+        "slug": "other-icecubesapp",
+        "files": [
+          "IceCubesApp/Info.plist"
+        ]
+      },
+      {
+        "name": "Other — IceCubesApp-Resources",
+        "slug": "other-icecubesapp-resources",
+        "files": [
+          "IceCubesApp/Resources/Preview Assets.xcassets/Contents.json"
+        ]
+      },
+      {
+        "name": "Other — IceCubesAppIntents",
+        "slug": "other-icecubesappintents",
+        "files": [
+          "IceCubesAppIntents/AppShortcuts.swift"
+        ]
+      },
+      {
+        "name": "Other — IceCubesAppWidgetsExtension-Assets.xcassets",
+        "slug": "other-icecubesappwidgetsextension-assets-xcassets",
+        "files": [
+          "IceCubesAppWidgetsExtension/Assets.xcassets/AccentColor.colorset/Contents.json",
+          "IceCubesAppWidgetsExtension/Assets.xcassets/AppIcon.appiconset/Contents.json",
+          "IceCubesAppWidgetsExtension/Assets.xcassets/Contents.json",
+          "IceCubesAppWidgetsExtension/Assets.xcassets/WidgetBackground.colorset/Contents.json"
+        ]
+      },
+      {
+        "name": "Other — IceCubesAppWidgetsExtension",
+        "slug": "other-icecubesappwidgetsextension",
+        "files": [
+          "IceCubesAppWidgetsExtension/IceCubesAppWidgetsExtensionBundle.swift",
+          "IceCubesAppWidgetsExtension/IceCubesAppWidgetsExtensionExtension.entitlements",
+          "IceCubesAppWidgetsExtension/Info.plist"
+        ]
+      },
+      {
+        "name": "Other — IceCubesNotifications",
+        "slug": "other-icecubesnotifications",
+        "files": [
+          "IceCubesNotifications/IceCubesNotifications.entitlements",
+          "IceCubesNotifications/Info.plist"
+        ]
+      },
+      {
+        "name": "Other — IceCubesShareExtension",
+        "slug": "other-icecubesshareextension",
+        "files": [
+          "IceCubesShareExtension/IceCubesShareExtension.entitlements",
+          "IceCubesShareExtension/Info.plist"
+        ]
+      },
+      {
+        "name": "Other — PRIVACY.MD",
+        "slug": "other-privacy-md",
+        "files": [
+          "PRIVACY.MD"
+        ]
+      },
+      {
+        "name": "Other — Packages-Account",
+        "slug": "other-packages-account",
+        "files": [
+          "Packages/Account/Package.swift",
+          "Packages/Account/README.md",
+          "Packages/Account/Tests/AccountTests/AccountMetricsStoreTests.swift"
+        ]
+      },
+      {
+        "name": "Other — Packages-AppAccount",
+        "slug": "other-packages-appaccount",
+        "files": [
+          "Packages/AppAccount/Package.swift",
+          "Packages/AppAccount/README.md"
+        ]
+      },
+      {
+        "name": "Other — Packages-Conversations",
+        "slug": "other-packages-conversations",
+        "files": [
+          "Packages/Conversations/Package.swift",
+          "Packages/Conversations/README.md"
+        ]
+      },
+      {
+        "name": "Other — Packages-DesignSystem",
+        "slug": "other-packages-designsystem",
+        "files": [
+          "Packages/DesignSystem/Package.swift",
+          "Packages/DesignSystem/README.md",
+          "Packages/DesignSystem/Sources/DesignSystem/Resources/Colors.xcassets/Contents.json",
+          "Packages/DesignSystem/Sources/DesignSystem/Resources/Colors.xcassets/label.colorset/Contents.json"
+        ]
+      },
+      {
+        "name": "Other — Packages-Env",
+        "slug": "other-packages-env",
+        "files": [
+          "Packages/Env/Package.swift",
+          "Packages/Env/README.md",
+          "Packages/Env/Tests/RouterTests.swift"
+        ]
+      },
+      {
+        "name": "Other — Packages-Explore",
+        "slug": "other-packages-explore",
+        "files": [
+          "Packages/Explore/Package.swift",
+          "Packages/Explore/README.md"
+        ]
+      },
+      {
+        "name": "Other — Packages-Lists",
+        "slug": "other-packages-lists",
+        "files": [
+          "Packages/Lists/Package.swift",
+          "Packages/Lists/README.md"
+        ]
+      },
+      {
+        "name": "Other — Packages-MediaUI",
+        "slug": "other-packages-mediaui",
+        "files": [
+          "Packages/MediaUI/Package.swift"
+        ]
+      },
+      {
+        "name": "Other — Packages-Models",
+        "slug": "other-packages-models",
+        "files": [
+          "Packages/Models/Package.swift",
+          "Packages/Models/README.md",
+          "Packages/Models/Tests/ModelsTests/HTMLStringTests.swift",
+          "Packages/Models/Tests/ModelsTests/QuoteTests.swift"
+        ]
+      },
+      {
+        "name": "Other — Packages-NetworkClient",
+        "slug": "other-packages-networkclient",
+        "files": [
+          "Packages/NetworkClient/Package.swift",
+          "Packages/NetworkClient/README.md",
+          "Packages/NetworkClient/Tests/NetworkClientTests/NetworkTests.swift"
+        ]
+      },
+      {
+        "name": "Other — Packages-Notifications",
+        "slug": "other-packages-notifications",
+        "files": [
+          "Packages/Notifications/Package.swift",
+          "Packages/Notifications/README.md"
+        ]
+      },
+      {
+        "name": "Other — Packages-StatusKit",
+        "slug": "other-packages-statuskit",
+        "files": [
+          "Packages/StatusKit/Package.swift",
+          "Packages/StatusKit/README.md",
+          "Packages/StatusKit/Sources/StatusKit/Editor/Namespace.swift",
+          "Packages/StatusKit/Sources/StatusKit/Row/StatusRowExternalView.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/AutocompleteServiceTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/CustomEmojiServiceTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/EditorStoreTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/MediaDescriptionServiceTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/MediaIngestionServiceTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/MediaUploadServiceTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/PostingServiceTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/TestImages.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/TextEditingServiceTests.swift",
+          "Packages/StatusKit/Tests/StatusKitTests/TextServiceTests.swift"
+        ]
+      },
+      {
+        "name": "Other — Packages-Timeline",
+        "slug": "other-packages-timeline",
+        "files": [
+          "Packages/Timeline/Package.swift",
+          "Packages/Timeline/README.md",
+          "Packages/Timeline/Tests/TimelineTests/MockTimelineStatusFetcher.swift",
+          "Packages/Timeline/Tests/TimelineTests/TimelineDatasourceMediaFilterTests.swift",
+          "Packages/Timeline/Tests/TimelineTests/TimelineFilterTests.swift",
+          "Packages/Timeline/Tests/TimelineTests/TimelineTestFactories.swift",
+          "Packages/Timeline/Tests/TimelineTests/TimelineViewModelTests.swift"
+        ]
+      },
+      {
+        "name": "Other — README.md",
+        "slug": "other-readme-md",
+        "files": [
+          "README.md"
+        ]
+      },
+      {
+        "name": "Other — TERMS.MD",
+        "slug": "other-terms-md",
+        "files": [
+          "TERMS.MD"
+        ]
+      },
+      {
+        "name": "Other — ci_scripts",
+        "slug": "other-ci-scripts",
+        "files": [
+          "ci_scripts/ci_post_xcodebuild.sh",
+          "ci_scripts/ci_pre_xcodebuild.sh"
+        ]
+      },
+      {
+        "name": "Other — screenshots.pco",
+        "slug": "other-screenshots-pco",
+        "files": [
+          "screenshots.pco/project"
+        ]
+      },
+      {
+        "name": "Other — scripts",
+        "slug": "other-scripts",
+        "files": [
+          "scripts/launch_sim.sh"
+        ]
+      }
+    ]
+  }
+]
